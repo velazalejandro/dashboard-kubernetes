@@ -50,3 +50,13 @@ Las vistas detalladas de las cargas de trabajo muestran información de estado y
 - Almacenamiento: La vista de almacenamiento muestra los recursos de PersistentVolumeClaim que utilizan las aplicaciones para almacenar datos.
 - ConfigMaps y secretos: Muestra los recursos de Kubernetes que se utilizan para la configuración en vivo de aplicaciones que se ejecutan en clústeres. La vista permite editar y administrar objetos de configuración y muestra secretos ocultos de forma predeterminada.
 - Visor de registros: Las lista de pods y las páginas de detalles se vinculan a un visor de registros integrado en Dashboard. El visor permite profundizar en los registros de los contenedores que pertenecen a un solo Pod.
+
+
+## Licencia 📄
+Bajo licencia GNU General Public License v3.0
+
+
+## Autor
+Alejandro Velaz
+
+🎓 Formación: ASIR
